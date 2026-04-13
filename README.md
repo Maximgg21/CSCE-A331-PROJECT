@@ -1,6 +1,7 @@
 # Mini Compiler
 
 A mini compiler built with Flex and Bison on WSL.
+GitHub page: https://github.com/Maximgg21/CSCE-A331-PROJECT
 
 ## Features
 - Basic arithmetic: `+`, `-`, `*`, `/`, `^`, `%`
