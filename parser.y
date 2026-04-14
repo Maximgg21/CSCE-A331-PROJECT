@@ -167,7 +167,6 @@ case_item
 %%
 
 int main(void) {
-    printf("Mini Compiler ready.\n");
     yyparse();
     return 0;
 }
